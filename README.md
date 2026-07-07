@@ -8,7 +8,7 @@
 
 ## 📖 Sobre este Repositorio
 
-Este repositorio documenta un **reto intensivo de 30 días** para dominar React, siguiendo estrictamente los estándares de la industria basados en el [React Roadmap de roadmap.sh](https://roadmap.sh/react).
+Este repositorio documenta un **reto intensivo de 30 días** para dominar React
 
 ### 🧠 La Filosofía: "Core First, Ecosystem Later"
 *   **¿Por qué JavaScript y no TypeScript?** Para evitar la curva de aprendizaje de la sintaxis de tipos y enfocarme 100% en el **modelo mental de React** (estado, ciclo de vida, composición). El salto a TypeScript será el siguiente paso natural.
